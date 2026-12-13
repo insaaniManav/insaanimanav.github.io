@@ -37,7 +37,7 @@ The book starts with an introduction to Oscar Wao, he is a fat, nerdy dominican 
 
 He hopelessly keeps falling in love pursuing women in his mind even tries in real life a few times but fails miserably
 
-Then they introduce his sister,"Lola", a beautiful young woman and a rebel who also doesn't seem to catch a break.
+Then they introduce his sister,"Lola", a beautiful young woman who turns out to be a rebel, always fighting with her mother, eventually running away with her boyfriend only to be treated even worse by his father and him. 
 
 And finally his mother, "Beli" a strict disciplinarian who has recurring cancer.
 
