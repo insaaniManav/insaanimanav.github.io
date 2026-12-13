@@ -27,7 +27,9 @@ Although if you were Haitian, [you didn't even need to be disloyal](https://en.w
  
 You hang a few photos of him in your home as god, don't badmouth him anywhere (The secret police were always listening) and finally let him have your daughter(or son) if he wants. That's pretty much it.
 
-Oh and one more quirk before we dive into the book, the primary language in Dominican Republic is Spanish, And the author's family is American, so he switches between Spanish and English Conversational phrases, idioms etc are often in Spanish. Chutnification as we call it when Rushdie switches to Hindi or uses phrases like "Funtoosh". 
+Oh and one more quirk before we dive into the book, the primary language in Dominican Republic is Spanish, And the author's family is American, so he switches between Spanish and English Conversational phrases, idioms etc are often in Spanish. 
+
+Chutneyfication as we call it when Rushdie switches to Hindi or uses phrases like "Funtoosh". 
 
 ---
 
