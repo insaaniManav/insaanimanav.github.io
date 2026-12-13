@@ -5,6 +5,9 @@ draft = false
 author = "Manav"
 +++
 
+Disclaimer : This post might contain spoilers, reader discretion advised (I just put this in all book review posts, for the uninitiated, this post might just contain spoilers)
+
+
 I was recently talking to a friend and the conversation eventually turned to politics, as it does.
 
 They said that they have the luxury of being "politically neutral" in life and don't identify with either of the wings . Lately though I have come to realize something that one of the political commentators I follow says a lot

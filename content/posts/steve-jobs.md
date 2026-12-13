@@ -74,8 +74,5 @@ Finally the book was a decent read, It's for Visionaries, for Dreamers,  for IIT
 Pick it up if you want to know more about the life of this Man, whether you idolize him or despise him, you will find enough examples to support your claim either way.
 
 ---
-### Unrelated, but eat here
-
-*Every post ends with a food recommendation. No reason. That's the tradition now.*
 
 Chards in Vasant has something called the Dirty Fried chicken fries. Tasted fairly clean to me if you ask me.
